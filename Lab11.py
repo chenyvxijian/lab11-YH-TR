@@ -1,4 +1,3 @@
-
 # https://github.com/chenyvxijian/lab11-YH-TR
 # Partner 1: Yun Hao
 # Partner 2: Tejal Rana
@@ -24,9 +23,9 @@ def mul(a, b):
 
 
 def div(a, b):
-    if b == 0:
+    if a == 0:
         raise ZeroDivisionError("Cannot divide by zero")
-    return a / b
+    return b / a
 
 
 def log(a, b):
