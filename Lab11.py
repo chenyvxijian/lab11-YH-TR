@@ -7,6 +7,18 @@ calculator.py
 - Defines functions used to create a simple calculator
 """
 
+def load_students():
+    students = {}
+
+    with open(STUDENTS_FILE, "r", encoding="utf-8") as file:
+        for line in file:
+            line = line.strip()
+            if line:
+                student_id = line[:3]
+                student_name = line[3:].strip()
+                students[student_id] = student_name
+
+    return students
 
 def find_assignment_id(assignments, assignment_name):
     for assignment_id, assignment in assignments.items():
